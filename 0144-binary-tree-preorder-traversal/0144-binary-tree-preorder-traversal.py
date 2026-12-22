@@ -10,7 +10,7 @@ class Solution(object):
         def preorder(root):
             
             if root is None:
-                return 
+                return result
             result.append(root.val)
             preorder(root.left)
             preorder(root.right)
