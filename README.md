@@ -27,4 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0102-binary-tree-level-order-traversal) |
+## Database
+|  |
+| ------- |
+| [1978-employees-whose-manager-left-the-company](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1978-employees-whose-manager-left-the-company) |
 <!---LeetCode Topics End-->
