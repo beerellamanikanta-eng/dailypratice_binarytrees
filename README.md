@@ -35,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1978-employees-whose-manager-left-the-company](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1978-employees-whose-manager-left-the-company) |
+## String
+|  |
+| ------- |
+| [3340-check-balanced-string](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/3340-check-balanced-string) |
 <!---LeetCode Topics End-->
