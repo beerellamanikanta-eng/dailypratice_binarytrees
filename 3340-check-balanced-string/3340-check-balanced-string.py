@@ -1,6 +1,6 @@
 class Solution(object):
     def isBalanced(self, num):
-        n =list(num)
+        n =num
         e=0
         o=0
         for i in range(len(n)):
