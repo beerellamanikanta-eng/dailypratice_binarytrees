@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0626-exchange-seats](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0626-exchange-seats) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1978-employees-whose-manager-left-the-company) |
 ## String
 |  |
