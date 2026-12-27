@@ -50,8 +50,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3340-check-balanced-string](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/3340-check-balanced-string) |
+| [3894-traffic-signal-color](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/3894-traffic-signal-color) |
 ## DP on Trees
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0543-diameter-of-binary-tree) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
