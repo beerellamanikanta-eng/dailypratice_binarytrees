@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0585-investments-in-2016](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0585-investments-in-2016) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0626-exchange-seats](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0626-exchange-seats) |
+| [1667-fix-names-in-a-table](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1667-fix-names-in-a-table) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1978-employees-whose-manager-left-the-company) |
 ## String
 |  |
