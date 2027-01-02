@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0626-exchange-seats](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0626-exchange-seats) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1484-group-sold-products-by-the-date](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1484-group-sold-products-by-the-date) |
 | [1517-find-users-with-valid-e-mails](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1667-fix-names-in-a-table) |
