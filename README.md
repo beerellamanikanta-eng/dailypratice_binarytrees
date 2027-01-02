@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1796-second-largest-digit-in-a-string) |
 | [3340-check-balanced-string](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/3340-check-balanced-string) |
 | [3894-traffic-signal-color](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/3894-traffic-signal-color) |
 ## DP on Trees
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/beerellamanikanta-eng/dailypratice_binarytrees/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
 | ------- |
